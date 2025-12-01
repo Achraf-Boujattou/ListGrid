@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.App_ListGridSpinnerr" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+        <item name="colorTertiary">@color/brand_accent</item>
+        <item name="colorOnTertiary">@color/surface_dark</item>
+        <item name="colorSurface">@color/surface_medium</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorBackground">@color/surface_dark</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <!-- Fond simple et professionnel -->
+        <item name="android:windowBackground">@color/surface_dark</item>
+    </style>
+
+    <style name="Theme.App_ListGridSpinnerr" parent="Base.Theme.App_ListGridSpinnerr" />
+</resources>
