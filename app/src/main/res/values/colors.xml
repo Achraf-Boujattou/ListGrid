@@ -3,18 +3,19 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="brand_primary">#7C4DFF</color>
-    <color name="brand_primary_dark">#5A31D0</color>
-    <color name="brand_secondary">#FF6584</color>
-    <color name="brand_accent">#64FFDA</color>
+    <!-- Palette claire et moderne -->
+    <color name="brand_primary">#2962FF</color>
+    <color name="brand_primary_dark">#0039CB</color>
+    <color name="brand_secondary">#FF6D00</color>
+    <color name="brand_accent">#00C853</color>
 
-    <color name="surface_dark">#0F172A</color>
-    <color name="surface_medium">#1E2347</color>
-    <color name="surface_light">#2D3461</color>
+    <color name="surface_dark">#ECEFF1</color>
+    <color name="surface_medium">#FFFFFF</color>
+    <color name="surface_light">#F5F5F5</color>
 
-    <color name="text_primary">#FFFFFF</color>
-    <color name="text_secondary">#C8D0FF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
 
-    <color name="chip_bg">#384069</color>
-    <color name="chip_bg_pressed">#4A5380</color>
+    <color name="chip_bg">#E0E0E0</color>
+    <color name="chip_bg_pressed">#BDBDBD</color>
 </resources>

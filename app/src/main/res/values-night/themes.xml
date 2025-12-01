@@ -1,20 +1,16 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Base application theme (optionnel: on garde une variante un peu plus sombre la nuit). -->
     <style name="Base.Theme.App_ListGridSpinnerr" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/brand_primary</item>
-        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
         <item name="colorSecondary">@color/brand_secondary</item>
-        <item name="colorOnSecondary">@color/text_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
         <item name="colorTertiary">@color/brand_accent</item>
-        <item name="colorOnTertiary">@color/surface_dark</item>
+        <item name="colorOnTertiary">@color/white</item>
         <item name="colorSurface">@color/surface_medium</item>
         <item name="colorOnSurface">@color/text_primary</item>
         <item name="colorBackground">@color/surface_dark</item>
         <item name="colorOnBackground">@color/text_primary</item>
-        <item name="android:windowBackground">@drawable/bg_app_gradient</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowTranslucentStatus">true</item>
-        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowBackground">@color/surface_dark</item>
     </style>
 </resources>
