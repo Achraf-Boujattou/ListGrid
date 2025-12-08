@@ -82,6 +82,9 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
         } else if (id == R.id.action_about) {
             openScreen(AboutActivity.class);
             return true;
+        } else if (id == R.id.action_map) {
+            openScreen(MapActivity.class);
+            return true;
         } else if (id == R.id.action_quit) {
             finishAffinity();
             return true;
@@ -97,6 +100,8 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
             openScreen(ContactActivity.class);
         } else if (id == R.id.nav_about) {
             openScreen(AboutActivity.class);
+        } else if (id == R.id.nav_map) {
+            openScreen(MapActivity.class);
         } else if (id == R.id.nav_quit) {
             finishAffinity();
         }

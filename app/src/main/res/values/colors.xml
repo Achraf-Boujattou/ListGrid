@@ -3,19 +3,19 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- Palette claire et moderne -->
-    <color name="brand_primary">#2962FF</color>
-    <color name="brand_primary_dark">#0039CB</color>
-    <color name="brand_secondary">#FF6D00</color>
-    <color name="brand_accent">#00C853</color>
+    <!-- Palette claire, moderne et professionnelle (proche Material Design) -->
+    <color name="brand_primary">#1976D2</color>        <!-- Bleu principal -->
+    <color name="brand_primary_dark">#004BA0</color>  <!-- Bleu foncé -->
+    <color name="brand_secondary">#FFC107</color>     <!-- Ambre pour les accents -->
+    <color name="brand_accent">#009688</color>        <!-- Teal / vert bleuté -->
 
-    <color name="surface_dark">#ECEFF1</color>
-    <color name="surface_medium">#FFFFFF</color>
-    <color name="surface_light">#F5F5F5</color>
+    <color name="surface_dark">#ECEFF1</color>   <!-- Fond des écrans (clair) -->
+    <color name="surface_medium">#FFFFFF</color> <!-- Cartes, barres -->
+    <color name="surface_light">#FAFAFA</color>  <!-- Arrière-plan global -->
 
-    <color name="text_primary">#212121</color>
-    <color name="text_secondary">#616161</color>
+    <color name="text_primary">#212121</color>   <!-- Texte principal (foncé) -->
+    <color name="text_secondary">#757575</color> <!-- Texte secondaire -->
 
-    <color name="chip_bg">#E0E0E0</color>
+    <color name="chip_bg">#E0E0E0</color>        <!-- Éléments discrets (fonds de tags, etc.) -->
     <color name="chip_bg_pressed">#BDBDBD</color>
 </resources>
